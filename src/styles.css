@@ -1,1 +1,26 @@
-/* You can add global styles to this file, and also import other style files */
+:root{
+  --font-titulos:"Oswald", sans-serif;
+  --font-parrafo:"Roboto Flex",sans-serif;
+  --color-barra-nav: #9E8161;
+  --color-fondo: #ffffff;
+}
+
+*{
+  font-family: var(--font-parrafo);
+  line-height: 20px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: var(--color-fondo);
+}
+
+.space-nav-bar{
+  margin-top: 100px;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,10 @@
+.contenedor{
+  width: auto;
+  height: 500px;
+  border: 2px solid black;
+}
+input[type="number"]{
+  -webkit-appearance: textfield !important;
+  margin: 0;
+  -moz-appearance: textfield !important;
+}

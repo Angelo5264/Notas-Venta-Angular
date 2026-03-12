@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-barra-nav);
+  z-index: 1000;
+}
+
+.caja-pequenia{
+  padding: 20px 20px;
+}
+.container{
+  max-width: 100%;  
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  color: white;
+}
+.move{
+  padding: 15px 15px ;
+}
